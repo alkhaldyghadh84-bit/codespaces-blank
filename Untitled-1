@@ -1,0 +1,23 @@
+import math
+from turtle import *
+def hearta(T) :
+    return 15*math.sin(T)**3
+def heartb(T) :
+    return 12*math.cos(T)-5*\
+       math.cos(2*T)-2*\
+             math.cos(3*T)-\
+             math.cos(4*T)
+
+speed(0)
+bgcolor("black")
+for i in range(10000):
+    goto(hearta(i)*20,heartb(i)*20)
+    for j in range(5):
+
+       color("#f7348")
+
+
+done()
+
+
+
